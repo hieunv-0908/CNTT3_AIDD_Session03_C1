@@ -1,0 +1,1 @@
+Nếu Nam giao luôn cho agent mà không hỏi chị Linh trước, agent sẽ phải tự đoán những điểm nào và lỗi phát sinh thuộc nguồn nào.
